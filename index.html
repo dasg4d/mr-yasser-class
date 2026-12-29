@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>حصة الأستاذ ياسر</title>
+<meta name="claude:search" content="Website of a first-person horror-comedy game that teaches English, set in a school at night. Visitors shine a torch at a 3D teacher who creeps closer when the light leaves him, answer sample exam questions, turn a 3D model of the school, and see pictures, controls and requirements. Dark blackboard look with chalk writing and red pen, in Arabic and English. Similar to a game landing page or a Baldi-style school horror game.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Almarai:wght@400;700&family=Aref+Ruqaa:wght@400;700&family=Caveat+Brush&display=swap">
+<style>
+:root{color-scheme:dark;--slate:#0d1512;--board:#14201b;--chalk:#f0eee2;--smear:#aab3a8;--red:#e8382b;--deep:#68120d;--wood:#3a2114;--wood2:#5b3520;--brass:#e8b95a;--night:#121a33;--paper:#e9dfbf;--ink:#231d16;--hand:"Aref Ruqaa","Aldhabi",serif;--body:Almarai,"Segoe UI",Tahoma,sans-serif}
+html[lang=en]{--hand:"Caveat Brush","Segoe Print",cursive}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:56px;scroll-behavior:smooth}
+body{margin:0;background:var(--slate);color:var(--chalk);font:17px/1.75 var(--body);overflow-x:clip}
+h1,h2,h3,p,ul,ol,dl,dd,figure{margin:0;padding:0}ul,ol{list-style:none}
+img,canvas{display:block;max-width:100%}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--brass);outline-offset:3px;border-radius:4px}
+h1,h2,h3,.hand{font-family:var(--hand);font-weight:700;line-height:1.2;text-wrap:balance}
+h1{font-size:clamp(46px,7.2vw,92px);line-height:1.15}
+h2{font-size:clamp(34px,4.6vw,52px);padding-bottom:20px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 220 16' preserveAspectRatio='none'%3E%3Cpath d='M3 6C60 2 150 3 216 5M10 12C70 8 140 9 190 11' fill='none' stroke='%23e8382b' stroke-width='2.6' stroke-linecap='round'/%3E%3C/svg%3E") no-repeat bottom right/min(220px,60%) 15px;width:fit-content;max-width:100%}
+html[lang=en] h2{background-position:bottom left}
+h3{font-size:27px}
+.band{padding-block:clamp(56px,7vw,104px);padding-inline:max(5vw,16px)}
+.in{max-width:1240px;margin-inline:auto}
+.lead{max-width:60ch;margin-top:18px;color:#d5d8cb}
+button,.btn{font:inherit;color:inherit;cursor:pointer}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:6px 26px;border:0;text-decoration:none;font-family:var(--hand);font-weight:700;font-size:24px;background:var(--red);color:#fff;clip-path:polygon(0 8%,4% 0,30% 5%,62% 0,97% 4%,100% 22%,98.6% 60%,100% 92%,70% 100%,40% 95%,8% 100%,1% 88%);transition:background .15s}
+.btn:hover{background:#ff5142}
+.ring{position:relative;min-height:44px;padding:6px 20px;border:0;background:none;font-family:var(--hand);font-size:22px;text-decoration:none;display:inline-flex;align-items:center;justify-content:center}
+.ring::before{content:"";position:absolute;inset:-3px -2px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 70' preserveAspectRatio='none'%3E%3Cpath d='M42 10C100-2 190 4 195 34C198 62 110 68 60 65C16 62 0 50 5 33C10 15 60 5 128 7' fill='none' stroke='%23e8382b' stroke-width='3' stroke-linecap='round' vector-effect='non-scaling-stroke'/%3E%3C/svg%3E") center/100% 100% no-repeat;opacity:0;pointer-events:none}
+.ring:hover::before,.ring[aria-pressed=true]::before,.ring.on::before{opacity:1}
+
+header{position:fixed;inset:0 0 auto;z-index:5;background:linear-gradient(#0d1512f2,#0d1512d9);border-bottom:6px solid var(--wood)}
+header .in{display:flex;align-items:center;gap:6px;padding:6px max(5vw,16px);max-width:none}
+header .logo{font:700 24px/1 var(--hand);text-decoration:none;margin-inline-end:auto;white-space:nowrap}
+header .ring{font-size:20px;padding:4px 13px;white-space:nowrap}
+
+.hero{position:relative;height:min(100svh,980px);min-height:620px;background:radial-gradient(ellipse at 30% 40%,#22352c,#0b120f 75%);overflow:hidden;display:flex;align-items:center;touch-action:pan-y}
+.hero canvas{position:absolute;inset:0;width:100%;height:100%;opacity:0;transition:opacity .8s}canvas.on{opacity:1!important}
+.hero.flat{background:linear-gradient(#0d1512a6,#0d1512a6),url(assets/poster.webp) 30% 20%/cover}.hero::after{content:"";position:absolute;inset:auto 0 0;height:90px;background:linear-gradient(transparent,var(--slate));pointer-events:none}
+.hero .in{position:relative;z-index:1;width:100%;padding:70px max(5vw,16px) 40px;pointer-events:none;max-width:1500px}
+.hero .txt{width:min(560px,52%);text-shadow:0 2px 14px #000b}
+.hero .btn,.hero .ring{pointer-events:auto}
+.hero .tag{font-size:clamp(25px,2.9vw,36px);font-weight:400;color:var(--chalk);margin-top:12px}
+.hero .say{max-width:44ch;margin:14px 0 24px}
+.acts{display:flex;flex-wrap:wrap;gap:14px 18px;align-items:center}
+#tell{position:absolute;z-index:2;bottom:34px;inset-inline-start:max(5vw,16px);font-family:var(--hand);font-size:23px;line-height:1.3;text-shadow:0 2px 8px #000;pointer-events:none}
+#tell.close{color:#ff8a7e;font-size:29px}
+
+.story{background:var(--slate)}
+.notes{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(14px,2vw,28px);margin-top:44px}
+.note{background:var(--paper);color:var(--ink);padding:26px 22px 20px;min-height:290px;display:flex;flex-direction:column;justify-content:space-between;gap:18px;background-image:linear-gradient(90deg,transparent 0 calc(100% - 15px),#d2453a66 0 calc(100% - 13px),transparent 0),repeating-linear-gradient(transparent 0 33px,#8b7e5a3d 33px 34px);clip-path:polygon(0 2%,9% 0,22% 1.6%,41% 0,63% 1.4%,84% 0,100% 1.8%,99% 34%,100% 66%,98.8% 99%,80% 97.8%,58% 100%,35% 98.2%,14% 100%,1% 98%,1.2% 50%)}
+.note:nth-child(odd){transform:rotate(-1.1deg)}.note:nth-child(even){transform:rotate(.9deg) translateY(12px)}
+.note p{font:700 26px/1.42 var(--hand)}
+.play{align-self:flex-start;display:inline-flex;align-items:center;gap:10px;min-height:44px;padding:4px 16px 4px 14px;background:none;border:2px solid #9b2016;color:#8c180f;border-radius:22px 18px 24px 17px;font-weight:700;font-size:15px}
+.play:hover,.play.on{background:#9b2016;color:#fff}
+.play i{width:0;height:0;border:7px solid transparent;border-inline-start:0;border-inline-end:0;border-left:11px solid currentColor}
+.play.on i{border:0;width:11px;height:13px;border-inline:4px solid currentColor}
+
+.exam{background:var(--wood);background-image:repeating-linear-gradient(91deg,#0000 0 160px,#0004 160px 163px),linear-gradient(#0003,#0000 30%)}
+.desk{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(20px,4vw,60px);align-items:stretch;margin-top:36px}
+.sheet{background:var(--paper);color:var(--ink);padding:clamp(20px,3vw,40px);position:relative;box-shadow:0 16px 0 -8px #0005,0 24px 40px #0007;background-image:radial-gradient(circle at 12% 88%,#8a5a2433 0 46px,#8a5a2455 47px 51px,transparent 53px),repeating-linear-gradient(transparent 0 37px,#8b7e5a30 37px 38px);min-height:500px;display:flex;flex-direction:column}
+.sheet header,.sheet .top{all:unset;display:flex;justify-content:space-between;gap:12px;font-weight:700;border-bottom:2px solid #231d1655;padding-bottom:8px}
+.sheet .top b{color:#a81c12;font:700 22px/1.4 var(--hand)}
+#ask{margin-top:20px;font-weight:700}
+#word{font:700 clamp(24px,3vw,34px)/1.35 Almarai,sans-serif;color:#1d3a86;margin:6px 0 18px;min-height:1.35em}
+#opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+#opts button{min-height:56px;padding:8px 12px;background:#fffbea;border:1.5px solid #231d1677;border-radius:5px;font-weight:700;color:var(--ink);font-size:18px}
+#opts button:hover:enabled{background:#fff;border-color:#a81c12}
+#opts .good{background:#cfe6bd;border-color:#2f6b25}#opts .bad{background:#f2c1b6;border-color:#a81c12;text-decoration:line-through}#opts button:disabled{cursor:default;opacity:1}
+#why{margin-top:16px;min-height:3.6em}#why b{color:#a81c12}#why b.ok{color:#2c6322}
+.sheet .foot{margin-top:auto;display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;padding-top:12px}
+.sheet .btn[hidden]{display:none}
+.snd{min-height:44px;background:none;border:0;text-decoration:underline;text-underline-offset:4px;font-weight:700}
+.stand{position:relative;display:flex;flex-direction:column;background:radial-gradient(ellipse at 50% 38%,#6a4a2c,#26150c 72%);min-height:500px}
+.stand canvas{flex:1;width:100%;height:0;min-height:400px;opacity:0;cursor:grab;touch-action:pan-y}
+.stand .row{display:flex;justify-content:center;flex-wrap:wrap;padding:8px 8px 14px;background:#1c0f08}
+.bubble{position:absolute;bottom:74px;inset-inline:14px;margin:auto;width:fit-content;max-width:90%;background:#0d1512e8;padding:6px 18px;font:700 23px/1.4 var(--hand);z-index:1;clip-path:polygon(0 10%,20% 0,55% 6%,100% 0,98% 55%,100% 94%,60% 100%,30% 94%,1% 100%)}.bubble:empty{display:none}
+
+.map{background:var(--night)}
+.model{position:relative;margin-top:20px;height:clamp(420px,52vw,660px)}
+.model canvas{-webkit-mask:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent);mask:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent);width:100%;height:100%;opacity:0;cursor:grab;touch-action:pan-y}
+.pin{position:absolute;left:0;top:0;pointer-events:none;font:700 19px/1.2 var(--hand);white-space:nowrap;text-shadow:0 0 5px #0a1022,0 0 5px #0a1022,0 1px 9px #0a1022;padding-bottom:14px;border-bottom:3px solid var(--chalk)}
+.pin.r{color:#ff9287;border-color:var(--red)}.pin.g{color:#ffd98d;border-color:var(--brass)}.pin.on{font-size:27px}
+canvas:not(.on)+#pins{display:none}.places{display:flex;flex-wrap:wrap;gap:4px 6px;justify-content:center}
+.street{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(20px,4vw,56px);align-items:center;margin-top:clamp(48px,6vw,84px)}
+.street img{width:100%;height:auto;border:10px solid var(--wood);outline:1px solid #000}
+.street p{margin-top:12px;max-width:52ch}
+
+.how{background:var(--board)}
+.cols{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:clamp(32px,5vw,76px);margin-top:40px}
+.rules li{padding-block:16px;border-bottom:1px dashed #f0eee244;display:grid;grid-template-columns:86px minmax(0,1fr);gap:16px;align-items:center}.rules li:last-child{border:0}
+.rules b{font:700 60px/1 Almarai,sans-serif;text-align:center;color:var(--chalk)}.rules li:nth-child(3) b{color:#ff7566}
+.keys{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 20px;align-content:start}
+.keys li{display:flex;align-items:center;gap:12px;min-height:46px;line-height:1.35}
+kbd{flex:none;min-width:44px;padding:5px 10px 8px;text-align:center;font:700 15px/1.5 Almarai,sans-serif;color:var(--ink);background:#ece7d6;border-radius:6px;box-shadow:0 4px 0 #9d957e,0 6px 8px #0009;direction:ltr}
+.lv{margin-top:clamp(44px,5vw,70px);display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0}
+.lv div{padding:22px clamp(14px,2vw,28px) 26px;background:#1d2d26}.lv div:nth-child(2){background:#4a1b14}.lv div:nth-child(3){background:#a31d13}
+.lv p{line-height:1.6;margin-top:6px}
+
+.pics{background:var(--slate)}
+.phead{display:flex;align-items:end;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.reel{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;margin-top:32px;padding-bottom:16px;scrollbar-color:var(--wood2) transparent}
+.reel figure{flex:0 0 min(860px,86%);scroll-snap-align:center}
+.reel img{width:100%;aspect-ratio:16/9;object-fit:cover;border:8px solid var(--wood)}
+.reel figcaption{padding-top:10px}
+
+.get{background:#8e1a11}
+.get h2{background-image:none;padding:0}
+.get dl{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;margin-top:34px}
+.get dt{font-size:15px;color:#ffd9d2}.get dd{font:700 30px/1.35 var(--hand)}
+.get .lead{color:#fff}
+footer{background:#080d0b;color:#bfc5b8;font-size:15px}
+footer .in{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:32px}
+footer .logo{font:700 32px/1.2 var(--hand);color:var(--chalk)}
+@media(max-width:1000px){.notes{grid-template-columns:repeat(2,minmax(0,1fr))}.get dl{grid-template-columns:repeat(2,minmax(0,1fr))}header .opt{display:none}}
+@media(max-width:760px){
+ body{font-size:16px}header .ring{padding:4px 9px;font-size:18px}header .logo{font-size:20px}
+ .hero{align-items:flex-end;min-height:680px}.hero .txt{width:100%}#tell{bottom:26px}.hero .in{padding-bottom:84px}.hero .in::before{content:"";position:absolute;inset:-60px 0 0;background:linear-gradient(transparent,#0d1512e6 38%);z-index:-1}.hero .say{margin:6px 0 16px}
+ .desk,.street,.cols,footer .in{grid-template-columns:minmax(0,1fr)}.sheet{min-height:0}
+ .pin:not(.on):not(.r):not(.g){display:none}.model{height:330px}
+}
+@media(max-width:520px){header .mid{display:none}.notes{grid-template-columns:minmax(0,1fr)}.note{min-height:200px}.keys{grid-template-columns:minmax(0,1fr)}.lv{grid-template-columns:minmax(0,1fr)}.rules li{grid-template-columns:60px minmax(0,1fr)}.rules b{font-size:46px}.get dd{font-size:25px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header><nav class="in" aria-label="الأقسام">
+ <a class="logo" href="#top" data-en="Mr. Yasser's Class">حصة الأستاذ ياسر</a>
+ <a class="ring opt" href="#story" data-en="Story">القصة</a>
+ <a class="ring mid" href="#exam" data-en="Exam">الامتحان</a>
+ <a class="ring opt" href="#school" data-en="The school">المدرسة</a>
+ <a class="ring mid" href="#how" data-en="How to play">طريقة اللعب</a>
+ <a class="ring opt" href="#pics" data-en="Pictures">الصور</a>
+ <button class="ring" id="lang" type="button" lang="en">English</button>
+</nav></header>
+
+<main>
+<section class="hero" id="top">
+ <canvas id="c1" aria-hidden="true"></canvas>
+ <div class="in"><div class="txt">
+  <h1 data-en="Mr. Yasser's Class">حصة الأستاذ ياسر</h1>
+  <p class="tag hand" data-en="Do your homework, or never leave">حل الواجب.. أو لا تطلع</p>
+  <p class="say" data-en="A first-person 3D game. You are locked in the school at night with an angry English teacher, and the only way out is to answer in English.">لعبة ثلاثية الأبعاد من منظورك. مقفّل عليك في المدرسة بالليل مع مدرس إنجليزي معصّب، وما تطلع إلا إذا جاوبت بالإنجليزي.</p>
+  <div class="acts"><a class="btn" href="#exam" data-en="Take the exam">ادخل الامتحان</a><a class="ring on" href="#get" data-en="About the game file">ملف اللعبة</a></div>
+ </div></div>
+ <p id="tell"></p>
+</section>
+
+<section class="band story" id="story"><div class="in">
+ <h2 data-en="Why is he so angry?">ليش معصّب؟</h2>
+ <p class="lead" data-en="Because of you. Press a page and he will read it to you.">بسببك انت. اضغط على أي ورقة وهو يقراها لك.</p>
+ <div class="notes" id="notes"></div>
+</div></section>
+
+<section class="band exam" id="exam"><div class="in">
+ <h2 data-en="Try one paper here">جرّب ورقة وحدة هنا</h2>
+ <p class="lead" data-en="Three questions from the real game. Get two right and the paper is solved.">ثلاث أسئلة من اللعبة نفسها. جاوب ثنتين صح وتنحل الورقة.</p>
+ <div class="desk">
+  <div class="sheet">
+   <div class="top"><span id="num"></span><b data-en="Mr. Yasser">الأستاذ ياسر</b></div>
+   <p id="ask"></p><p id="word" dir="ltr"></p><div id="opts"></div>
+   <p id="why" aria-live="polite"></p>
+   <div class="foot"><button class="btn" id="next" type="button" hidden></button><button class="snd" id="snd" type="button" aria-pressed="true"></button></div>
+  </div>
+  <div class="stand">
+   <p class="bubble" id="bubble"></p>
+   <canvas id="c2" tabindex="0" role="img" aria-label="مجسم أستاذ ياسر، لفّه بالسحب أو بالأسهم" data-en-label="3D model of Mr. Yasser. Drag or use the arrow keys to turn him"></canvas>
+   <div class="row" id="moves"><button class="ring" type="button" data-m="stand" aria-pressed="true" data-en="Stand">وقّفه</button><button class="ring" type="button" data-m="walk" aria-pressed="false" data-en="Walk">مشّه</button><button class="ring" type="button" data-m="run" aria-pressed="false" data-en="Run">ركّضه</button></div>
+  </div>
+ </div>
+</div></section>
+
+<section class="band map" id="school"><div class="in">
+ <h2 data-en="The school you are locked in">المدرسة اللي انحبست فيها</h2>
+ <p class="lead" data-en="This is the game's own map, with walls and buildings laid out like a real school in Bahrain. Turn it, or pick a place.">هذي خريطة اللعبة نفسها، ومبانيها مرتبة على شكل مدرسة حقيقية في البحرين. لفّها بيدك أو اختر مكان.</p>
+ <div class="model"><canvas id="c3" tabindex="0" role="img" aria-label="مجسم المدرسة، لفّه بالسحب أو بالأسهم" data-en-label="3D model of the school. Drag or use the arrow keys to turn it"></canvas><div id="pins" aria-hidden="true"></div></div>
+ <div class="places" id="places"></div>
+ <div class="street"><img src="assets/street.webp" alt="الحارة بالليل والمطر ينزل" data-en-alt="The neighbourhood on a rainy night" width="1400" height="787" loading="lazy"><div><h3 data-en="And a second map: the neighbourhood">وخريطة ثانية: الحارة</h3><p data-en="Your house, the grocery shop, the football pitch, and his house too. It rains, lightning strikes, and the papers are hidden between the homes.">بيتكم والبقالة والملعب، وبيته هو بعد. المطر ينزل والبرق يضرب، والأوراق مخبّية بين البيوت.</p></div></div>
+</div></section>
+
+<section class="band how" id="how"><div class="in">
+ <h2 data-en="How to get out">كيف تطلع منها</h2>
+ <div class="cols">
+  <ol class="rules">
+   <li><b>7</b><p data-en="exam papers are hidden around the map. An arrow shows you the way to the next one.">أوراق امتحان مخبّية في الخريطة، وسهم يدلّك على اللي عليها الدور.</p></li>
+   <li><b>2</b><p data-en="right answers out of three solve a paper. Some questions are choices, some are word order, and some you listen to and type.">إجابتين صح من ثلاث تحل الورقة. فيه أسئلة اختيار، وترتيب كلمات، وكلمات تسمعها وتكتبها.</p></li>
+   <li><b>3</b><p data-en="catches and you fail. Hide in a wardrobe, close the door behind you, and walk softly.">مرات يمسكك فيها وترسب. تخبّى في الدولاب، وسكّر الباب وراك، وامش بشويش.</p></li>
+  </ol>
+  <ul class="keys" id="keys"></ul>
+ </div>
+ <div class="lv">
+  <div><h3 data-en="Easy">سهل</h3><p data-en="Simple words, and a teacher who takes his time.">كلمات بسيطة، ومدرس على مهله.</p></div>
+  <div><h3 data-en="Hard">صعب</h3><p data-en="Grammar joins in. He walks faster and sees further.">تدخل القواعد، ويصير أسرع ويشوفك من أبعد.</p></div>
+  <div><h3 data-en="Hellish">جهنمي</h3><p data-en="The hardest questions, and his fastest run.">أصعب الأسئلة، وأسرع ركضة عنده.</p></div>
+ </div>
+</div></section>
+
+<section class="band pics" id="pics"><div class="in">
+ <div class="phead"><h2 data-en="Pictures from the game">صور من اللعبة</h2><div><button class="ring" type="button" id="prev" data-en="Previous">السابقة</button><button class="ring" type="button" id="fwd" data-en="Next">التالية</button></div></div>
+ <div class="reel" id="reel" tabindex="0" role="region" aria-label="صور من اللعبة" data-en-label="Pictures from the game"></div>
+</div></section>
+
+<section class="band get" id="get"><div class="in">
+ <h2 data-en="One file, and class begins">ملف واحد وتبدأ الحصة</h2>
+ <p class="lead" id="getp" data-en="Nothing to install. The game is passed between friends for now, so ask whoever sent you this page for the file.">ما تحتاج تثبّت شي. اللعبة الحين تنتقل بين الأصدقاء، فاطلب الملف من اللي رسل لك الصفحة.</p>
+ <p id="dl"></p>
+ <dl>
+  <div><dt data-en="File">الملف</dt><dd data-en="exe, about 13 MB">exe، تقريباً 13 ميجا</dd></div>
+  <div><dt data-en="System">النظام</dt><dd data-en="Windows, 64-bit">ويندوز 64 بت</dd></div>
+  <div><dt data-en="Graphics">كرت الشاشة</dt><dd data-en="OpenGL 3.3 or later">OpenGL 3.3 وفوق</dd></div>
+  <div><dt data-en="Languages">اللغة</dt><dd data-en="Arabic and English">عربي وإنجليزي</dd></div>
+ </dl>
+</div></section>
+</main>
+
+<footer class="band"><div class="in">
+ <p class="logo" data-en="Mr. Yasser's Class">حصة الأستاذ ياسر</p>
+ <div><p data-en="A free, non-commercial game. The characters and the story are made up.">لعبة مجانية وغير تجارية. الشخصيات والقصة من الخيال.</p>
+ <p dir="ltr" lang="en" style="text-align:start">Voice: elevenlabs.io. School layout: © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>. Event code adapted from PixelGuy123, Rodion and Todd Brentlinger (MIT). Footstep recordings: Kenney, TinyWorlds and Fantozzi (CC0).</p></div>
+</div></footer>
+
+<script src="scene.js"></script>
+<script>
+{
+// When the game has a public link, put it here and the page grows a download button.
+const DOWNLOAD = 'game/mr-yasser-class.zip';
+const $ = id => document.getElementById(id), doc = document.documentElement;
+let en = false; try { en = localStorage.getItem('yasser-lang') === 'en'; } catch {}
+const L = (ar, e) => en ? e : ar, esc = s => s.replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+
+// ---------- sound: one clip at a time, only after a click ----------
+let au = null, auBtn = null, talk = true;
+const hush = () => { if (au) au.pause(); au = null; if (auBtn) auBtn.classList.remove('on'); auBtn = null; };
+const say = (clip, btn) => { hush(); au = new Audio('assets/' + (en ? 'en_' : '') + clip + '.mp3'); auBtn = btn || null; if (btn) btn.classList.add('on'); au.onended = hush; au.play().catch(hush); };
+let stepA = null, touched = false; addEventListener('pointerdown', () => touched = true, { once: true });
+
+// ---------- lists ----------
+const STORY = [['st0', 'أستاذ ياسر سهر للفجر، يكتب امتحان الإنجليزي بيده', 'Mr. Yasser stayed up until dawn, writing the English exam by hand'], ['st1', 'وانت ما ذاكرت.. فأخذت الأوراق السبع وخبّيتها في كل مكان', 'You had not studied, so you took all seven papers and hid them'], ['st2', 'الصبح وقف قدام الصف ويده فاضية، والكل ضحك عليه', 'In the morning he stood in front of the class with empty hands, and everyone laughed'], ['st4', 'قفل البوابة، وما تطلع إلا والأوراق السبع راجعة ومحلولة', 'He locked the gate. You leave when all seven papers are back, and solved']];
+const KEYS = [['W A S D', 'امش', 'Walk'], ['Shift', 'اركض', 'Run'], ['Ctrl', 'امش بشويش', 'Sneak'], ['E', 'افتح وخذ واستخدم', 'Open, take, use'], ['F', 'الكشاف', 'Torch'], ['Q', 'ارم طبشورة تلهيه', 'Throw chalk to distract him'], ['1', 'مشروب طاقة', 'Energy drink'], ['2', 'الجرس', 'Bell'], ['Tab', 'قائمة الأوراق', 'List of papers'], ['Esc', 'وقّف اللعبة', 'Pause']];
+const PICS = [['caught', 'مسكك. وعيونه حمر، يعني الوضع مو زين.', 'He caught you. Red eyes are not a good sign.'], ['run', 'وصل الغضب للأحمر. اركض!', 'His anger hit red. Run!'], ['gate', 'بوابة الحارة تحت المطر.', 'The neighbourhood gate in the rain.'], ['bell', 'رن جرس المدرسة، فما يسمع خطواتك شوي.', 'The school bell is ringing, so he cannot hear your steps for a while.'], ['angel', 'واحد واقف بعيد. لا تلف وجهك عنه.', 'Someone is standing over there. Do not look away.'], ['school', 'ساحة المدرسة بالليل.', 'The school yard at night.'], ['poster', 'أستاذ ياسر والمسطرة.', 'Mr. Yasser and his ruler.']];
+const PLACES = [[-28, -20.8, 'الإدارة', 'Office'], [-57, 8.5, 'المبنى الغربي', 'West block'], [-56, 37.7, 'المبنى الجنوبي', 'South block'], [-28, 3, 'مبنى الساحة', 'Yard block'], [-2, -4, 'الكافتيريا', 'Cafeteria'], [-3, 23, 'الصالة الرياضية', 'Sports hall'], [6, 42.3, 'المكتبة', 'Library'], [35, -14, 'الورش', 'Workshops'], [-64, -14, 'المواقف', 'Parking'], [-65, 2, 'تصحى هنا', 'You wake up here', 'g'], [45.4, 5, 'هو يبدأ من هنا', 'He starts here', 'r'], [-12.3, -22.3, 'البوابة', 'The gate', 'g']];
+
+// Questions, from the game. The first choice is the right one.
+const M = 'وش معنى الكلمة؟|What does the word mean?', F = 'كمّل الفراغ|Fill the gap', X = 'وش عكس الكلمة؟|What is the opposite?', P = 'وش الماضي من الفعل؟|What is the past form?', W = 'أي كلمة مكتوبة صح؟|Which word is spelled correctly?';
+const Q = [
+ [M, 'homework', ['واجب منزلي', 'عمل خشبي', 'بيت جديد', 'وظيفة'], ['school work done at home', 'a wooden toy', 'a new building', 'a paid job'], 'الواجب المدرسي. وهو سبب كل مشاكلك مع أستاذ ياسر.', 'Work that a teacher gives you to do at home.'],
+ [M, 'escape', ['يهرب', 'يصرخ', 'يصعد', 'ينام'], ['to get away', 'to shout', 'to climb', 'to sleep'], 'يهرب، وهذا اللي تحاول تسويه الحين.', 'This is what you are trying to do now.'],
+ [M, 'forget', ['ينسى', 'يسامح', 'يعطي', 'يتذكر'], ['to not remember', 'to excuse someone', 'to hand over', 'to keep in mind'], 'ينسى، والماضي منها forgot.', 'The past is forgot.'],
+ [M, 'kitchen', ['مطبخ', 'دجاج', 'غرفة نوم', 'سكين'], ['the room for cooking', 'a farm bird', 'the room for sleeping', 'a tool for cutting'], 'المطبخ. أما chicken فهي الدجاج.', 'Do not mix it up with chicken, the bird.'],
+ [F, 'She ___ to school every day.', ['goes', 'go', 'going', 'gone'], 0, 'مع she وhe وit نضيف s أو es للفعل في المضارع البسيط.', 'In the present simple, he, she and it take -s or -es.'],
+ [F, 'Mr. Yasser is the ___ teacher in the school.', ['strictest', 'stricter', 'strict', 'more strict'], 0, 'لتفضيل واحد على الكل: the مع est.', 'To say that one is above all the others, use the and -est.'],
+ [F, 'You ___ not run in the hallway.', ['must', 'are', 'have', 'do'], 0, 'must not تعني ممنوع.', 'Must not means that it is not allowed.'],
+ [F, 'This house is ___ than that one.', ['bigger', 'big', 'biggest', 'more big'], 0, 'للمقارنة بين اثنين نضيف er وبعدها than.', 'To compare two things, add -er and use than.'],
+ [X, 'ancient', ['modern', 'old', 'tall', 'famous'], 0, 'ancient قديم جداً، وعكسها modern حديث.', 'Ancient means very old. Modern means new.'],
+ [X, 'brave', ['cowardly', 'strong', 'clever', 'angry'], 0, 'brave شجاع، وعكسها cowardly جبان.', 'A brave person faces danger. A cowardly person runs away.'],
+ [P, 'catch', ['caught', 'catched', 'cought', 'catch'], 0, 'catch وماضيها caught، وهذا اللي يصير لك إذا ما ركضت.', 'The past is caught, which is what happens if you do not run.'],
+ [P, 'buy', ['bought', 'buyed', 'brought', 'buys'], 0, 'buy وماضيها bought. أما brought فهي ماضي bring.', 'The past is bought. Brought is the past of bring.'],
+ [W, '', ['necessary', 'neccessary', 'necesary', 'neccesary'], 0, 'necessary: حرف c واحد وحرفين s.', 'Necessary has one c and two s.']];
+
+// ---------- exam ----------
+const shuffle = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+const LINES = { right: ['صح. هالمرة مشيتها لك', 'Correct. I will let it go this time'], wrong0: ['غلط! ارجع ذاكر!', 'Wrong! Go back and study!'], wrong1: ['وش هالإجابة؟', 'What kind of answer is that?'], win: ['طلعت؟ بس الواجب عليك بكرة', 'You got out? Homework is due tomorrow'], failed: ['رسبت! الحصة الجاية معي!', 'You failed! See you next class!'] };
+let paper, n, good, order, picked, done, line = '', ex = null, last = [];
+const newPaper = () => { paper = shuffle(Q.filter(q => !last.includes(q))).slice(0, 3); last = paper; n = good = 0; done = false; line = ''; deal(); };
+const deal = () => { order = shuffle([0, 1, 2, 3]); picked = -1; };
+const speak = (k, mood, sec) => { line = k; if (ex && mood) ex.mood(mood, sec); if (talk) say(k); };
+function drawExam() {
+  const q = paper[n], o = en && q[3] ? q[3] : q[2]; $('num').textContent = L(`سؤال ${n + 1} من 3، صح: ${good}`, `Question ${n + 1} of 3, right: ${good}`); $('ask').textContent = q[0].split('|')[+en]; $('word').textContent = q[1]; $('word').hidden = !q[1];
+  $('opts').innerHTML = order.map(i => `<button type="button" id="opt${i}" data-i="${i}" ${q[3] ? '' : 'dir="ltr"'} ${picked < 0 ? '' : 'disabled'} class="${picked < 0 ? '' : i === 0 ? 'good' : i === picked ? 'bad' : ''}">${esc(o[i])}</button>`).join('');
+  $('why').innerHTML = picked < 0 ? '' : `<b class="${picked ? '' : 'ok'}">${picked ? L('غلط.', 'Wrong.') : L('صح!', 'Right!')}</b> ${esc(en ? q[5] : q[4])}` + (done ? `<br><b class="${good > 1 ? 'ok' : ''}">${good > 1 ? L(`${good} من 3. انحلّت الورقة، باقي ست في اللعبة.`, `${good} of 3. Paper solved, and six more wait in the game.`) : L(`${good} من 3. في اللعبة كان لحقك الحين.`, `${good} of 3. In the game he would be chasing you by now.`)}</b>` : '');
+  $('next').hidden = picked < 0; $('next').textContent = done ? L('ورقة ثانية', 'Another paper') : L('السؤال اللي بعده', 'Next question'); $('snd').textContent = talk ? L('سكّت الأستاذ', 'Mute the teacher') : L('خلّه يتكلم', 'Let him talk'); $('snd').setAttribute('aria-pressed', talk);
+  $('bubble').textContent = line ? LINES[line][+en] : L('حليت الواجب؟', 'Did you do your homework?');
+}
+$('opts').addEventListener('click', e => { const b = e.target.closest('button'); if (!b || picked >= 0) return; picked = +b.dataset.i; if (!picked) good++; done = n === 2; const ok = !picked; speak(done ? (good > 1 ? 'win' : 'failed') : ok ? 'right' : 'wrong' + (n % 2), ok && (!done || good > 1) ? 'right' : done && good > 1 ? 'right' : 'wrong', 3); drawExam(); $('next').focus({ preventScroll: true }); });
+$('next').addEventListener('click', () => { hush(); if (done) newPaper(); else { n++; line = ''; deal(); } drawExam(); const f = $('opts').querySelector('button'); if (f) f.focus({ preventScroll: true }); });
+$('snd').addEventListener('click', () => { talk = !talk; if (!talk) hush(); drawExam(); });
+$('moves').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; for (const x of $('moves').children) x.setAttribute('aria-pressed', x === b); if (ex) ex.mood(b.dataset.m); });
+
+// ---------- school ----------
+let sch = null, spot = -1;
+$('places').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; const i = +b.dataset.i; spot = spot === i ? -1 : i; drawPlaces(); if (sch) sch.focus(spot < 0 ? null : [PLACES[spot][0], 0, PLACES[spot][1]]); });
+function drawPlaces() { $('places').innerHTML = PLACES.map((p, i) => `<button class="ring" type="button" id="pl${i}" data-i="${i}" aria-pressed="${i === spot}">${p[en ? 3 : 2]}</button>`).join(''); $('pins').innerHTML = PLACES.map((p, i) => `<span class="pin ${p[4] || ''} ${i === spot ? 'on' : ''}">${p[en ? 3 : 2]}</span>`).join(''); if (sch) sch.focus(spot < 0 ? null : [PLACES[spot][0], 0, PLACES[spot][1]]); }
+const pins = at => { const w = $('c3').clientWidth, h = $('c3').clientHeight; [...$('pins').children].forEach((s, i) => { const [x, y] = at([PLACES[i][0], 5, PLACES[i][1]]), px = x * w, py = y * h, ok = px > 4 && px < w - 4 && py > 30 && py < h; s.style.visibility = ok ? 'visible' : 'hidden'; const sw = s.offsetWidth / 2; s.style.transform = `translate(${Math.min(w - sw * 2, Math.max(0, px - sw))}px,${py}px) translateY(-100%)`; }); };
+
+// ---------- pictures ----------
+const reel = $('reel'), slide = d => { const f = [...reel.children], mid = reel.getBoundingClientRect(), c = mid.left + mid.width / 2; let k = 0, best = 1e9; f.forEach((x, i) => { const r = x.getBoundingClientRect(), q = Math.abs(r.left + r.width / 2 - c); if (q < best) { best = q; k = i; } }); const t = f[(k + d + f.length) % f.length]; const r = t.getBoundingClientRect(); reel.scrollBy({ left: r.left + r.width / 2 - c, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }); };
+$('prev').addEventListener('click', () => slide(-1)); $('fwd').addEventListener('click', () => slide(1)); reel.addEventListener('keydown', e => { const k = { ArrowLeft: -1, ArrowRight: 1 }[e.key]; if (k) { e.preventDefault(); slide(en ? k : -k); } });
+
+// ---------- story ----------
+$('notes').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; if (b.classList.contains('on')) hush(); else say(b.dataset.c, b); });
+
+// ---------- chalk on the board behind him ----------
+function chalkTexture() {
+  const c = document.createElement('canvas'); c.width = 2048; c.height = 640; const g = c.getContext('2d'); g.fillStyle = '#000'; g.fillRect(0, 0, 2048, 640); const fam = en ? '"Caveat Brush"' : '"Aref Ruqaa"', t = L('لازم أحل الواجب', 'I must do my homework'); g.textAlign = 'center'; g.textBaseline = 'middle'; g.direction = en ? 'ltr' : 'rtl';
+  let s = 7; const r = () => (s = (s * 16807) % 2147483647) / 2147483647;
+  for (let y = 0; y < 7; y++) for (let x = 0; x < 5; x++) { g.save(); g.translate(230 + x * 400 + r() * 20, 70 + y * 84 + r() * 8); g.rotate((r() - 0.5) * 0.05); g.font = `400 ${50 + r() * 6}px ${fam}, serif`; g.fillStyle = `rgba(255,255,255,${0.16 + r() * 0.2})`; g.fillText(t, 0, 0); g.restore(); }
+  g.globalCompositeOperation = 'multiply'; for (let i = 0; i < 9; i++) { const x = r() * 2048, y = r() * 640, w = 160 + r() * 260, q = g.createRadialGradient(x, y, 10, x, y, w); q.addColorStop(0, '#333'); q.addColorStop(1, '#fff'); g.fillStyle = q; g.fillRect(x - w, y - w, w * 2, w * 2); }
+  g.globalCompositeOperation = 'destination-out'; g.globalAlpha = 0.22; for (let i = 0; i < 9000; i++) g.fillRect(r() * 2048, r() * 640, 2, 2); g.globalAlpha = 1; g.globalCompositeOperation = 'destination-over'; g.fillStyle = '#000'; g.fillRect(0, 0, 2048, 640); return c;
+}
+
+// ---------- language ----------
+let room = null, tellS = '';
+const TELL = { calm: ['حرّك الكشاف، بس لا تلفه عنه', 'Move the torch, but keep it on him'], dark: ['لفّيت عنه.. وهو يمشي', 'You looked away, and he is walking'], close: ['رجّع النور عليه!', 'Put the light back on him!'] };
+const tell = k => { tellS = k; $('tell').textContent = room ? TELL[k][+en] : ''; $('tell').className = k; };
+function words() {
+  doc.lang = en ? 'en' : 'ar'; doc.dir = en ? 'ltr' : 'rtl'; $('lang').textContent = en ? 'العربية' : 'English'; $('lang').lang = en ? 'ar' : 'en'; document.title = L('حصة الأستاذ ياسر', "Mr. Yasser's Class");
+  for (const x of document.querySelectorAll('[data-en]')) { if (!x.dataset.ar) x.dataset.ar = x.textContent; x.textContent = en ? x.dataset.en : x.dataset.ar; }
+  for (const [d, a] of [['enLabel', 'aria-label'], ['enAlt', 'alt']]) for (const x of document.querySelectorAll(d === 'enLabel' ? '[data-en-label]' : '[data-en-alt]')) { if (!x.dataset.arText) x.dataset.arText = x.getAttribute(a); x.setAttribute(a, en ? x.dataset[d] : x.dataset.arText); }
+  $('notes').innerHTML = STORY.map(s => `<article class="note"><p>${s[en ? 2 : 1]}</p><button class="play" type="button" data-c="${s[0]}"><i></i>${L('اسمعها', 'Listen')}</button></article>`).join('');
+  $('keys').innerHTML = KEYS.map(k => `<li><kbd>${k[0]}</kbd><span>${k[en ? 2 : 1]}</span></li>`).join('');
+  reel.innerHTML = PICS.map(p => `<figure><img src="assets/${p[0]}.webp" alt="${p[en ? 2 : 1]}" loading="lazy"><figcaption>${p[en ? 2 : 1]}</figcaption></figure>`).join('');
+  if (DOWNLOAD) { $('dl').innerHTML = `<a class="btn" style="background:#0d1512;margin-top:20px" href="${esc(DOWNLOAD)}">${L('نزّل اللعبة', 'Download the game')}</a>`; $('getp').textContent = L('نزّل الملف، فك الضغط، وافتح اللعبة. ما تحتاج تثبّت شي. ممكن ويندوز يطلع لك تنبيه، لأن اللعبة ما عليها توقيع شركة.', 'Download it, unzip it and open the game. Nothing to install. Windows may show a warning, because the game is not signed by a company.'); }
+  drawExam(); drawPlaces(); if (tellS) tell(tellS);
+}
+$('lang').addEventListener('click', () => { en = !en; hush(); try { localStorage.setItem('yasser-lang', en ? 'en' : 'ar'); } catch {} words(); document.fonts.load(`400 50px ${en ? '"Caveat Brush"' : '"Aref Ruqaa"'}`, L('لازم', 'I must')).finally(() => room && room.redraw()); });
+newPaper(); words();
+
+// ---------- start the 3D parts; without WebGL the pictures stay ----------
+const fail = (id, e) => { console.warn(id, e); $(id).style.display = 'none'; if (id === 'c1') $('top').classList.add('flat'); };
+document.fonts.load(`400 50px ${en ? '"Caveat Brush"' : '"Aref Ruqaa"'}`, L('لازم أحل', 'I must')).catch(() => 0).then(() => ClassRoom($('c1'), { area: $('top'), side: () => en ? 1 : -1, board: chalkTexture, tell, step: near => { if (!touched || !talk) return; stepA = stepA || new Audio('assets/step.mp3'); stepA.currentTime = 0; stepA.volume = 0.25 + 0.5 * near; stepA.play().catch(() => 0); } })).then(r => { room = r; tell('calm'); }).catch(e => fail('c1', e));
+const soon = (id, f) => { const io = new IntersectionObserver(es => { if (es.some(e => e.isIntersecting)) { io.disconnect(); f().catch(e => fail(id, e)); } }, { rootMargin: '600px' }); io.observe($(id)); };
+soon('c2', async () => { ex = await Examiner($('c2')); });
+soon('c3', async () => { sch = await School($('c3'), { pins }); });
+}
+</script>
+</body>
+</html>
